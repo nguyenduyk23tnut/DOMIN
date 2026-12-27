@@ -65,7 +65,10 @@ Hãy đóng vai lập trình viên Android chuyên nghiệp, xây dựng cho tô
 - Viết bằng tiếng Việt giới thiệu ứng dụng, ý tưởng, luật chơi, tính năng và thông tin tác giả.
 ```
 
-*(Ảnh minh họa Bước 1: sẽ bổ sung sau khi chụp màn hình đoạn trao đổi prompt).*
+<p align="center">
+  <img src="images/01-y-tuong-prompt.jpg" width="750" alt="Prompt hoàn chỉnh cho ứng dụng Dò Mìn" /><br />
+  <em>Hình 1.1. Prompt hoàn chỉnh đã tinh chỉnh được đưa vào Google AI Studio.</em>
+</p>
 
 ---
 
