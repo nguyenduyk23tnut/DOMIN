@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dò Mìn</string>
+    <string name="diff_easy">Dễ (8×8)</string>
+    <string name="diff_medium">TB (10×10)</string>
+    <string name="diff_hard">Khó (12×12)</string>
+    <string name="mode_reveal">Chế độ: Mở ô</string>
+    <string name="mode_flag">Chế độ: Cắm cờ</string>
+    <string name="timer_format">%1$ds</string>
+    <string name="best_record_none">Kỷ lục: --</string>
+    <string name="best_record_value">Kỷ lục: %1$ds</string>
+    <string name="status_ready">Chạm một ô bất kỳ để bắt đầu (ô đầu luôn an toàn)</string>
+    <string name="status_playing">Đang chơi — Nhấn giữ ô để cắm/gỡ cờ nhanh</string>
+    <string name="status_lost">💥 Bạn đã chạm phải mìn! Bấm Chơi lại để thử lại.</string>
+    <string name="status_won">🎉 Chiến thắng sau %1$d giây!</string>
+    <string name="dialog_lost_title">Thua cuộc!</string>
+    <string name="dialog_lost_message">Bạn đã mở trúng mìn sau %1$d giây. Thử lại ván mới nhé!</string>
+    <string name="dialog_won_title">Chúc mừng chiến thắng!</string>
+    <string name="dialog_won_message">Bạn đã hoàn thành mức %1$s trong %2$d giây.</string>
+    <string name="dialog_won_new_record">🏆 Kỷ lục mới ở mức %1$s: %2$d giây!</string>
+    <string name="btn_play_again">Chơi lại</string>
+    <string name="btn_close">Đóng</string>
+    <string name="author_title">Thông tin tác giả</string>
+    <string name="author_name">Tác giả: Nguyễn Duy</string>
+    <string name="author_class">Lớp: K59KTP</string>
+    <string name="author_mssv">MSSV: K235480106102</string>
+</resources>
